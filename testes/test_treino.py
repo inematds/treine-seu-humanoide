@@ -121,6 +121,12 @@ class Plano(unittest.TestCase):
         self.assertIn("Resolva antes de tudo", x)
         self.assertNotIn("## Gravação", x)
 
+    def test_comando_do_plano_vem_completo(self):
+        roda("plano", "--quero", "tarefa", "--modelo", "g1-edu", "--saida", str(self.p))
+        x = self.p.read_text(encoding="utf-8")
+        self.assertIn("treino.py liberar minha-lista.csv", x)
+        self.assertIn("## Treino", x)
+
     def test_nao_sobrescreve(self):
         self.p.write_text("meu")
         self.assertEqual(roda("plano", "--quero", "pronto", "--modelo", "g1", "--saida", str(self.p))[0], 2)

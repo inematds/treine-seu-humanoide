@@ -52,7 +52,7 @@ Este kit serve para você saber o que o robô já faz, o que falta ensinar e por
 - **[Perguntas ao vendedor](modelos/perguntas-ao-vendedor.md):** dez perguntas para fazer antes de pagar.
 - **[Lista de conferência](modelos/antes-do-robo-real.csv):** os dez itens antes de ligar o robô real, com um [exemplo preenchido](exemplos/antes-do-robo-real.csv).
 - **[Playbook](PLAYBOOK.md):** ensina a montar o kit da pasta vazia, com pedidos para a IA.
-- **[28 testes automáticos](testes/test_treino.py):** conferem as contas, os bloqueios e se todo fato tem fonte.
+- **[29 testes automáticos](testes/test_treino.py):** conferem as contas, os bloqueios e se todo fato tem fonte.
 
 ---
 
@@ -66,7 +66,7 @@ cd treine-seu-humanoide
 python3 -m unittest discover -s testes
 ```
 
-A saída termina em `Ran 28 tests` e `OK`.
+A saída termina em `Ran 29 tests` e `OK`.
 
 | Comando | Para que serve |
 |---|---|

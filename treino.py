@@ -194,12 +194,14 @@ def c_plano(a):
         L += ["## Gravação", "", f"- {a.certas} gravações certas, {total} contando as descartadas",
               f"- {hm(minutos)} com o robô e duas pessoas", f"- Referência: {faixa(a.certas)}",
               "- [ ] Mude a posição do objeto entre uma gravação e outra. Mantenha a mesa, a luz e a câmera.", ""]
+        L += ["## Treino", "", "- [ ] Passe as gravações para o formato do LeRobot e treine num computador com placa de vídeo ou na nuvem.",
+              "- [ ] Leve o arquivo treinado para o computador ligado ao robô.", ""]
     L += ["## Ordem", ""]
     if c["id"] == "pronto":
         L += ["1. [ ] Leia o manual e treine a parada de emergência.", "2. [ ] Use só em área plana e livre."]
     else:
         L += ["1. [ ] Faça primeiro no simulador.", "2. [ ] Teste num segundo simulador ou num segundo cenário.",
-              "3. [ ] Preencha `modelos/antes-do-robo-real.csv` e rode `treino.py liberar`.",
+              "3. [ ] Copie `modelos/antes-do-robo-real.csv` para `minha-lista.csv`, preencha e rode `python3 treino.py liberar minha-lista.csv`.",
               "4. [ ] Só então ligue o robô real, pelo roteiro da ferramenta."]
     L += ["", "## Quando parar", "", "- [ ] Três rodadas sem melhorar: volte para as gravações ou para a regra de pontos.", ""]
     destino.write_text("\n".join(L), encoding="utf-8")
