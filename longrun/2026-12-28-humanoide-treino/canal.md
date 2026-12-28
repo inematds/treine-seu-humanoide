@@ -9,3 +9,6 @@
 - 28/12 · armadilha: `curl`/`wget` no Bash derruba o comando inteiro (hook do context-mode); buscar página pelo ctx_execute.
 - 28/12 · fato: sessão vizinha faz o curso FTH 5 (`~/projetos/robot/longrun/2026-12-28-fth5-treinar`), com kit e 2 vídeos no lives6 sobre FTH 1 a 5. Gancho deste guia: "nem todo robô deixa ensinar; descubra antes de pagar" (compra). Não usar gancho de curso nem de "treinar de verdade".
 - 28/12 · pendente: quando `formacao-fth-treinar-v72` responder 200, pôr o link na parte 5 do guia e no README.
+- 28/12 · armadilha: o `rodar.sh` dos lotes ev-* injeta o pedido por `sed`; pedido com quebra de linha vira prompt vazio. Uma linha só.
+- 28/12 · fato: o Codex tem cota hoje (imagem e revisor); a revisão saiu cruzada (saída 0).
+- 28/12 · fato: publicado em https://inematds.github.io/treine-seu-humanoide/guia/ ; links em `~/projetos/output/ev-treine-seu-humanoide/LINKS.md`.
