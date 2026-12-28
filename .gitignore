@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+plano*.md
+*.codex.log
+guia/assets/hero.png

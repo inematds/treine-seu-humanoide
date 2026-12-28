@@ -1,0 +1,6 @@
+id,quero,nivel,parte,jeito,precisa_programar,precisa_maos,precisa,comeca_sem_robo,ferramenta,url
+pronto,"andar, acenar e mostrar o que já vem",1,2,Usar o que vem pronto,não,não,"robô, controle, aplicativo e área livre",não,manual e aplicativo do fabricante,https://www.unitree.com/app/g1/
+rotina,juntar ações prontas numa sequência,2,2,Montar uma rotina,sim,não,versão que aceita programa e um computador ligado ao robô,sim,unitree_sdk2_python,https://github.com/unitreerobotics/unitree_sdk2_python
+tarefa,"pegar, guardar, separar ou dobrar coisas",3,3,Ensinar mostrando,sim,sim,"versão que aceita programa, mãos, óculos de realidade virtual, duas pessoas e placa de vídeo",sim,xr_teleoperate e LeRobot,https://github.com/unitreerobotics/xr_teleoperate
+movimento,"dança, gesto ou golpe novo",4,4,Copiar o movimento de uma pessoa,sim,não,"versão que aceita programa, um movimento gravado com licença e placa de vídeo NVIDIA",sim,GMR e unitree_rl_mjlab,https://github.com/YanjieZe/GMR
+andar,"andar em terreno difícil, com carga ou em escada",5,5,Tentativa e erro no simulador,sim,não,versão que aceita programa e placa de vídeo NVIDIA,sim,mjlab ou unitree_rl_mjlab,https://github.com/mujocolab/mjlab

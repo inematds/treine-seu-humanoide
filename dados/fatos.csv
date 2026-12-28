@@ -1,0 +1,40 @@
+id,tema,fato,tipo,quem_diz,conferido,url
+g1-fechado,caixa,"Na tabela do fabricante, desenvolvimento próprio aparece só no G1 EDU. No G1 de US$ 13.500 a linha está vazia",fabricante,Unitree,2026-12-28,https://www.unitree.com/g1/
+r1-fechado,caixa,No R1 a mesma tabela só marca o R1 EDU. As versões de US$ 4.900 e US$ 5.900 ficam vazias,fabricante,Unitree,2026-12-28,https://www.unitree.com/R1
+r1-diverge,caixa,"O texto de destaque da página do R1 fala em interfaces de controle totalmente abertas, o que diverge da tabela da mesma página",fabricante,Unitree,2026-12-28,https://www.unitree.com/R1
+sem-dedos,caixa,G1 e R1 básicos vêm sem mão com dedos; ela é opcional nas versões EDU,fabricante,Unitree,2026-12-28,https://www.unitree.com/g1/
+limites,caixa,O fabricante aconselha a pessoa física a entender bem as limitações dos humanoides antes de comprar,fabricante,Unitree,2026-12-28,https://www.unitree.com/g1/
+neo-basico,caixa,O NEO chega com autonomia básica para os primeiros donos e ganha capacidade com o tempo,fabricante,1X,2026-12-28,https://www.1x.tech/order
+neo-especialista,caixa,"Tarefa que o NEO não sabe: um especialista da 1X supervisiona o robô à distância em horário marcado, e isso ajuda o robô a aprender",fabricante,1X,2026-12-28,https://www.1x.tech/order
+k1-aberto,caixa,O Booster K1 libera desenvolvimento próprio nas três versões e levanta sozinho depois de cair,fabricante,Booster Robotics,2026-12-28,https://www.booster.tech/booster-k1/
+optimus-figure,caixa,As páginas da Figure lidas não mostram preço nem pedido. A Tesla prevê entregar o Optimus a clientes externos no fim de 2027,imprensa,Electrek,2026-12-28,https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/
+garantia-queda,seguranca,A garantia não cobre dano de tombo ou queda em piso plano durante a operação,fabricante,Unitree,2026-12-28,https://www.unitree.com/terms/
+garantia-programa,seguranca,A garantia não cobre dano causado por programa feito pelo próprio usuário no modo de desenvolvedor,fabricante,Unitree,2026-12-28,https://www.unitree.com/terms/
+idade,seguranca,O manual do G1 diz que o robô não é brinquedo e não se destina a menores de 18 anos,manual,Unitree,2026-12-28,https://marketing.unitree.com/article/en/G1/User_Manual.html
+dois-metros,seguranca,"O manual do G1 pede pelo menos 2 metros entre o robô e obstáculos, água e aglomeração de pessoas",manual,Unitree,2026-12-28,https://marketing.unitree.com/article/en/G1/User_Manual.html
+desligar-cai,seguranca,"Se o G1 perder energia em pé, ele cai pesado no chão",manual,Unitree,2026-12-28,https://marketing.unitree.com/article/en/G1/User_Manual.html
+parada,seguranca,"No G1, segurar L2 e B por mais de 5 segundos põe o robô no modo amortecido: ele desce devagar até o chão",manual,Unitree,2026-12-28,https://marketing.unitree.com/article/en/G1/User_Manual.html
+gestos,pronto,O controle do G1 já dispara gestos como acenar e apertar a mão,manual,Unitree,2026-12-28,https://marketing.unitree.com/article/en/G1/Remote_Control.html
+escada-padrao,pronto,O modo de andar padrão do G1 não inclui subir escada,manual,Unitree,2026-12-28,https://marketing.unitree.com/article/en/G1/Remote_Control.html
+robotskills,rotina,"A Unitree publicou habilidades prontas que um agente de IA comanda, sem gravar dados e sem treinar. Os robôs citados são R1-D, R1-7a e G1-D",documentação,Unitree,2026-12-28,https://github.com/unitreerobotics/unitree_robotskills
+robotskills-aviso,rotina,"O mesmo projeto avisa: robô em movimento pode ferir pessoas; fique ao lado, com a parada de emergência ao alcance",documentação,Unitree,2026-12-28,https://github.com/unitreerobotics/unitree_robotskills
+sdk-gestos,rotina,O programa aberto da Unitree tem exemplos em Python de gestos e de andar para o G1,documentação,Unitree,2026-12-28,https://github.com/unitreerobotics/unitree_sdk2_python
+oculos,tarefa,"O programa oficial para comandar o robô com o corpo aceita Apple Vision Pro, PICO 4 Ultra Enterprise e Meta Quest 3",documentação,Unitree,2026-12-28,https://github.com/unitreerobotics/xr_teleoperate
+demos-50,tarefa,"Para o SmolVLA, a recomendação é começar com cerca de 50 gravações da tarefa. Com 25 o resultado foi ruim",documentação,Hugging Face LeRobot,2026-12-28,https://github.com/huggingface/lerobot/blob/main/docs/source/smolvla.mdx
+demos-100,tarefa,O guia de robô real do GR00T pede pelo menos 100 gravações válidas,documentação,NVIDIA,2026-12-28,https://github.com/NVIDIA/Isaac-GR00T/blob/main/getting_started/real_world_deployment.md
+demos-200,tarefa,"No tutorial da NVIDIA em que o G1 põe a maçã no prato, são pelo menos 200 gravações certas",documentação,NVIDIA,2026-12-28,https://nvidia-isaac.github.io/GR00T-E2E-Reference-Workflow/real-robot-workflow/real-record.html
+duas-pessoas,tarefa,"O mesmo tutorial pede duas pessoas na gravação: uma comanda, a outra só vigia a segurança",documentação,NVIDIA,2026-12-28,https://nvidia-isaac.github.io/GR00T-E2E-Reference-Workflow/real-robot-workflow/real-record.html
+gpu-groot,tarefa,"Para ajustar o GR00T N1.7 a uma tarefa, a NVIDIA recomenda placa de vídeo com 40 GB de memória ou mais",documentação,NVIDIA,2026-12-28,https://github.com/NVIDIA/Isaac-GR00T
+smolvla-tempo,tarefa,"O ajuste do SmolVLA leva cerca de 4 horas numa placa A100, e há um caderno pronto no Google Colab para quem não tem placa",documentação,Hugging Face LeRobot,2026-12-28,https://github.com/huggingface/lerobot/blob/main/docs/source/smolvla.mdx
+groot2,tarefa,"O GR00T 2 foi apresentado em novembro de 2026. A página oficial do código ainda traz o N1.7, e não achamos os pesos do 2",documentação,NVIDIA,2026-12-28,https://github.com/NVIDIA/Isaac-GR00T
+gmr,movimento,"O GMR converte movimento humano gravado para o corpo do robô, inclusive o G1",documentação,GMR,2026-12-28,https://github.com/YanjieZe/GMR
+sonic-gpus,movimento,"Treinar do zero o SONIC, que copia movimentos em geral, pede 64 placas de vídeo ou mais. Os pesos prontos são públicos",documentação,NVIDIA,2026-12-28,https://github.com/NVlabs/GR00T-WholeBodyControl/blob/main/docs/source/user_guide/training.md
+boxe,movimento,"No simulador, o boxe copiado de uma pessoa rodou 10 segundos com o G1 pendurado. Solto, sem treino para seguir o movimento, ele caiu em 1,68 segundo",medição nossa,INEMA (FTH 3),2026-10-19,https://github.com/inematds/formacao-fth-corpo-inteiro-v72/tree/main/kit/saidas
+nvidia-gpu,andar,"O mjlab, usado para treinar o G1 a andar, exige placa de vídeo NVIDIA. No Mac só dá para assistir ao resultado",documentação,mjlab,2026-12-28,https://github.com/mujocolab/mjlab
+copias,andar,O exemplo oficial do mjlab treina 4.096 cópias virtuais do G1 ao mesmo tempo,documentação,mjlab,2026-12-28,https://github.com/mujocolab/mjlab
+meia-hora,andar,"Num artigo de 2025, o G1 virtual aprendeu a andar em chão plano em menos de 30 minutos, com duas placas RTX 4090",artigo,MuJoCo Playground,2026-12-28,https://arxiv.org/html/2502.08844
+sim-andar,andar,"No simulador, o G1 com o andar pronto percorreu 6,6 metros em 10 segundos. Sem ele, caiu em 1,4 segundo",medição nossa,INEMA (FTH 1),2026-10-19,https://github.com/inematds/formacao-fth-locomocao-v72/tree/main/kit/saidas
+pendurado,robo-real,"O roteiro da Unitree começa com o robô pendurado, espera os motores soltos e só depois baixa a corda aos poucos",documentação,Unitree,2026-12-28,https://github.com/unitreerobotics/unitree_rl_gym/blob/main/deploy/deploy_real/README.md
+agile,robo-real,"Há exceção: no tutorial da maçã, a NVIDIA manda não ligar o controle das pernas com o robô no ar. Vale o roteiro da ferramenta que você usa",documentação,NVIDIA,2026-12-28,https://nvidia-isaac.github.io/GR00T-E2E-Reference-Workflow/real-robot-workflow/real-deployment.html
+dois-comandos,robo-real,"Se o seu programa e o controle remoto mandam ao mesmo tempo, o G1 executa os dois e pode ficar instável",manual,Unitree,2026-12-28,https://marketing.unitree.com/article/en/G1/User_Manual.html
+ambiente-igual,robo-real,O acerto depende de o lugar de uso ser parecido com o lugar onde você gravou,documentação,NVIDIA,2026-12-28,https://nvidia-isaac.github.io/GR00T-E2E-Reference-Workflow/real-robot-workflow/real-deployment.html

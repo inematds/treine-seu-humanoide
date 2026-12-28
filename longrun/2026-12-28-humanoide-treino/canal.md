@@ -1,0 +1,11 @@
+# Canal — humanoide-treino
+- 28/12 · decisão: "inema.robot e lives6" = destinos (grupo do Telegram e canal do YouTube), como nas ordens anteriores do Nei.
+- 28/12 · decisão: projeto novo, não mexe no curso `robot`; não repete `humanoide-na-pratica` (contas/serviços).
+- 28/12 · trava: treino em GPU na máquina continua sem aprovação do Nei; o kit é só biblioteca padrão do Python.
+- 28/12 · fato: pesquisas com fonte literal em `~/projetos/output/treine-seu-humanoide-guia/{caixa,escada}.md`; FOCO e corpo do guia na mesma pasta. Conferi à mão na fonte: Unitree G1/R1 (Secondary Development só no EDU), termos de garantia, 50/100/200 gravações, 64 GPUs do SONIC, 30 min no MuJoCo Playground, RobotSkills.
+- 28/12 · fato: gerador do corpo PT = `~/projetos/output/treine-seu-humanoide-guia/corpo.py`; depois da tradução, editar `corpo.pt.html` e rodar `novo-guia.py treine-seu-humanoide --idiomas`.
+- 28/12 · fato: imagens do guia em `~/projetos/output/treine-seu-humanoide-guia/img` (gera.sh, cenas.tsv); banners por `banners.sh` na pasta de cima. O Codex gera imagem hoje, apesar do registro "sem cota até 31/12".
+- 28/12 · armadilha: `orientar-banner.sh` sugeriu luz âmbar (proibida pela V18); a capa padrão sai com rosto: passar `--cena` com visor preto.
+- 28/12 · armadilha: `curl`/`wget` no Bash derruba o comando inteiro (hook do context-mode); buscar página pelo ctx_execute.
+- 28/12 · fato: sessão vizinha faz o curso FTH 5 (`~/projetos/robot/longrun/2026-12-28-fth5-treinar`), com kit e 2 vídeos no lives6 sobre FTH 1 a 5. Gancho deste guia: "nem todo robô deixa ensinar; descubra antes de pagar" (compra). Não usar gancho de curso nem de "treinar de verdade".
+- 28/12 · pendente: quando `formacao-fth-treinar-v72` responder 200, pôr o link na parte 5 do guia e no README.
