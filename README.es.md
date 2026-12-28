@@ -11,6 +11,8 @@ Quieres un humanoide que haga tu trabajo, y no solo el de la publicidad. No todo
 ## 📖 Guía de uso
 
 - [Guía ilustrada, en 6 partes](https://inematds.github.io/treine-seu-humanoide/guia/es/)
+- 🎬 Video (en portugués): [Este robot no aprende contigo: descúbrelo antes de pagar](https://www.youtube.com/watch?v=KKVbk0qaYm8)
+- 🎬 Short (en portugués): [El robot copió el boxeo y se cayó en el simulador: copiar no basta](https://www.youtube.com/watch?v=9ZB4bi3p27o)
 - [Playbook: de la carpeta vacía al kit](PLAYBOOK.es.md)
 - Kit: este repositorio
 

@@ -11,6 +11,8 @@ You want a humanoid that does your work, not just the work in the ads. Not every
 ## 📖 User guide
 
 - [Illustrated guide, in 6 parts](https://inematds.github.io/treine-seu-humanoide/guia/en/)
+- 🎬 Video (in Portuguese): [This robot doesn't learn from you: find out before you pay](https://www.youtube.com/watch?v=KKVbk0qaYm8)
+- 🎬 Short (in Portuguese): [The robot copied boxing and fell in the simulator: copying isn't enough](https://www.youtube.com/watch?v=9ZB4bi3p27o)
 - [Playbook: from an empty folder to the kit](PLAYBOOK.en.md)
 - Kit: this repository
 

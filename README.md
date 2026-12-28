@@ -11,6 +11,8 @@ Você quer um humanoide que faça o seu trabalho, e não só o da propaganda. Ne
 ## 📖 Guia de uso
 
 - [Guia ilustrado, em 6 partes](https://inematds.github.io/treine-seu-humanoide/guia/)
+- 🎬 Vídeo: [Este robô não aprende com você: descubra antes de pagar](https://www.youtube.com/watch?v=KKVbk0qaYm8)
+- 🎬 Short: [O robô copiou o boxe e caiu no simulador: copiar não basta](https://www.youtube.com/watch?v=9ZB4bi3p27o)
 - [Playbook: da pasta vazia ao kit](PLAYBOOK.md)
 - Kit: este repositório
 
