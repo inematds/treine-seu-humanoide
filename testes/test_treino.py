@@ -157,6 +157,20 @@ class Liberar(unittest.TestCase):
     def test_completa_libera(self):
         self.assertEqual(roda("liberar", self.grava(self.modelo().replace(",não", ",sim")))[0], 0)
 
+    def test_aceita_ingles_e_espanhol(self):
+        for sim in ("yes", "sí", "SI"):
+            self.assertEqual(roda("liberar", self.grava(self.modelo().replace(",não", "," + sim)))[0], 0, sim)
+        self.assertEqual(roda("liberar", self.grava(self.modelo().replace(",não", ",no")))[0], 1)
+
+    def test_lista_em_cada_idioma(self):
+        for lang, item in ((".en", "The battery is charged"), (".es", "La batería está cargada")):
+            texto = (RAIZ / "modelos" / f"antes-do-robo-real{lang}.csv").read_text(encoding="utf-8")
+            self.assertEqual(roda("liberar", self.grava(texto.replace(",no", ",yes")))[0], 0)
+            c, o, _ = roda("liberar", self.grava(texto.replace(",no", ",yes").replace(item + ",yes", item + ",no")))
+            self.assertEqual(c, 1)
+            self.assertIn("falta 1 de 10", o)
+            self.assertIn(item, o)
+
     def test_apagar_item_nao_libera(self):
         linhas = self.modelo().replace(",não", ",sim").splitlines()
         c, o, _ = roda("liberar", self.grava("\n".join(linhas[:-2])))

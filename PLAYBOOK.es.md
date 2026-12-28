@@ -23,7 +23,7 @@ treine-seu-humanoide/
 ├── dados/modelos.csv                # ficha de los robots, con fuente y fecha
 ├── dados/caminhos.csv               # los cinco niveles de entrenamiento
 ├── dados/fatos.csv                  # datos con fuente
-├── modelos/antes-do-robo-real.csv   # lista de verificación
+├── modelos/antes-do-robo-real.es.csv   # lista de verificación
 ├── modelos/perguntas-ao-vendedor.md
 ├── exemplos/antes-do-robo-real.csv
 └── testes/test_treino.py
@@ -33,7 +33,7 @@ treine-seu-humanoide/
 
 1. 🧠 Crea la carpeta: `mkdir -p meu-humanoide/{dados,modelos,exemplos,testes} && cd meu-humanoide`.
 2. 🧠 Copia de este repositorio los archivos del árbol de arriba. Para escribirlos desde cero con tu IA, usa los pedidos de la sección 5.
-3. ⚙️ Ejecuta `python3 -m unittest discover -s testes`. Está listo cuando aparezca `Ran 29 tests` y `OK`.
+3. ⚙️ Ejecuta `python3 -m unittest discover -s testes`. Está listo cuando aparezca `Ran 31 tests` y `OK`.
 4. ⚙️ Ejecuta `python3 treino.py caminho --quero tarefa --modelo g1; echo $?`. Está listo cuando aparezca `BLOQUEADO no Unitree G1` (BLOQUEADO en el Unitree G1) y el código `1`.
 5. ⚙️ Ejecuta `python3 treino.py plano --quero tarefa --modelo g1-edu --nome "Guardar canecas"`. Está listo cuando exista el `plano.md`.
 6. 🧠 Lee la ficha oficial de tu robot y agrega una línea en `dados/modelos.csv`, con el enlace y la fecha.
@@ -55,7 +55,7 @@ treine-seu-humanoide/
 | `o modelo '…' não está na tabela` (el modelo '…' no está en la tabla) | Usa uno de los códigos listados o agrega la línea en el CSV |
 | `BLOQUEADO` (BLOQUEADO) | Lee el motivo: versión cerrada, sin manos, o programa abierto no encontrado |
 | `plano.md já existe` (plano.md ya existe) | Elige otro nombre con `--saida` |
-| `escreva sim ou não` (escribe sí o no) | La columna `feito` solo acepta sí o no |
+| `escreva sim ou não` (escribe sí o no) | La columna `feito` acepta sim, sí o yes, y não o no |
 
 ## 7. Mantener al día
 

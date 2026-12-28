@@ -32,7 +32,7 @@ Don't command any robot, don't install any training software, and don't use any 
 
 ## How much it costs
 
-The guide, the kit, and the courses are free, and nothing here charges per use. If you ask an AI for help, it uses up your plan's limit. What costs money is the rest: a computer with an NVIDIA graphics card for the heavy training, and the robot, from US$4,900 (R1 AIR) to US$29,900 (H2), not including tax and shipping, prices read on 28/12/2026. Unitree's EDU versions are quoted on request.
+The guide, the kit, and the courses are free, and nothing here charges per use. If you ask an AI for help, it uses up your plan's limit. What costs money is the rest: a computer with an NVIDIA graphics card for the heavy training, and the robot, from US$4,900 (R1 AIR) to US$29,900 (H2), not including tax and shipping, prices read on December 28, 2026. Unitree's EDU versions are quoted on request.
 
 ## What's in the kit
 
@@ -49,16 +49,16 @@ This kit helps you find out what the robot already does, what still needs to be 
 
 **And what comes with it**
 
-- **[Questions for the seller](modelos/perguntas-ao-vendedor.md):** ten questions to ask before paying.
-- **[Checklist](modelos/antes-do-robo-real.csv):** the ten items to check before turning on the real robot, with a [filled-in example](exemplos/antes-do-robo-real.csv).
+- **[Questions for the seller](modelos/perguntas-ao-vendedor.en.md):** ten questions to ask before paying.
+- **[Checklist](modelos/antes-do-robo-real.en.csv):** the ten items to check before turning on the real robot, with a [filled-in example](exemplos/antes-do-robo-real.csv).
 - **[Playbook](PLAYBOOK.en.md):** teaches you to build the kit from an empty folder, with requests for the AI.
-- **[29 automated tests](testes/test_treino.py):** check the calculations, the blocks, and whether every fact has a source.
+- **[31 automated tests](testes/test_treino.py):** check the calculations, the blocks, and whether every fact has a source.
 
 ---
 
 ## Technical installation
 
-Python 3.8 or newer, standard library only. Checked on Linux with Python 3.12 on 28/12/2026. It uses no internet, AI, or API, and sends no commands to any robot.
+Python 3.8 or newer, standard library only. Checked on Linux with Python 3.12 on December 28, 2026. It uses no internet, AI, or API, and sends no commands to any robot.
 
 ```sh
 git clone https://github.com/inematds/treine-seu-humanoide.git
@@ -66,7 +66,7 @@ cd treine-seu-humanoide
 python3 -m unittest discover -s testes
 ```
 
-The output ends with `Ran 29 tests` and `OK`.
+The output ends with `Ran 31 tests` and `OK`.
 
 | Command | What it is for |
 |---|---|
@@ -106,7 +106,7 @@ The transition to the real robot is covered in [From simulator to floor](https:/
 - INEMA has no physical humanoid. Its own measurements come from a simulator, on CPU.
 - The GPU training described here comes from the official documentation; we have not reproduced it yet.
 - `LIBERADO` (CLEARED) means the sheet does not rule it out. Confirm the version in writing with the seller.
-- "Not found" refers to the pages read on 28/12/2026.
+- "Not found" refers to the pages read on December 28, 2026.
 
 ## The process, from start to finish
 

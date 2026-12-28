@@ -33,7 +33,7 @@ treine-seu-humanoide/
 
 1. 🧠 Crie a pasta: `mkdir -p meu-humanoide/{dados,modelos,exemplos,testes} && cd meu-humanoide`.
 2. 🧠 Copie deste repositório os arquivos da árvore acima. Para escrever do zero com a sua IA, use os pedidos da seção 5.
-3. ⚙️ Rode `python3 -m unittest discover -s testes`. Pronto quando sair `Ran 29 tests` e `OK`.
+3. ⚙️ Rode `python3 -m unittest discover -s testes`. Pronto quando sair `Ran 31 tests` e `OK`.
 4. ⚙️ Rode `python3 treino.py caminho --quero tarefa --modelo g1; echo $?`. Pronto quando sair `BLOQUEADO no Unitree G1` e o código `1`.
 5. ⚙️ Rode `python3 treino.py plano --quero tarefa --modelo g1-edu --nome "Guardar canecas"`. Pronto quando existir o `plano.md`.
 6. 🧠 Leia a ficha oficial do seu robô e acrescente uma linha em `dados/modelos.csv`, com o link e a data.

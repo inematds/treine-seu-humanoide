@@ -18,6 +18,8 @@ import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+SIM = ("sim", "sí", "si", "yes")
+NAO = ("não", "nao", "no", "")
 
 
 class Erro(Exception):
@@ -112,15 +114,17 @@ def conferir(caminho):
     for col in ("item", "feito"):
         if col not in linhas[0]:
             raise Erro(f"falta a coluna '{col}'")
-    esperados = [l["item"].strip() for l in ler(AQUI / "modelos" / "antes-do-robo-real.csv")]
     resposta = {}
     for n, l in enumerate(linhas, 2):
         item, v = (l["item"] or "").strip(), (l["feito"] or "").strip().lower()
-        if v not in ("sim", "não", "nao", ""):
-            raise Erro(f"linha {n}: escreva sim ou não")
+        if v not in SIM + NAO:
+            raise Erro(f"linha {n}: escreva sim ou não (também vale yes, no, sí)")
         if item in resposta:
             raise Erro(f"linha {n}: item repetido: {item}")
-        resposta[item] = v == "sim"
+        resposta[item] = v in SIM
+    # a lista existe em três idiomas: vale a que tem mais itens em comum com o arquivo
+    listas = [[l["item"].strip() for l in ler(p)] for p in sorted((AQUI / "modelos").glob("antes-do-robo-real*.csv"))]
+    esperados = max(listas, key=lambda itens: sum(i in resposta for i in itens))
     return [i for i in esperados if not resposta.get(i, False)], len(esperados)
 
 

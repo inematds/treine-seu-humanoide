@@ -49,10 +49,10 @@ Este kit sirve para que sepas qué hace ya el robot, qué falta enseñarle y por
 
 **Y lo que viene incluido**
 
-- **[Preguntas al vendedor](modelos/perguntas-ao-vendedor.md):** diez preguntas para hacer antes de pagar.
-- **[Lista de verificación](modelos/antes-do-robo-real.csv):** los diez puntos antes de encender el robot real, con un [ejemplo completado](exemplos/antes-do-robo-real.csv).
+- **[Preguntas al vendedor](modelos/perguntas-ao-vendedor.es.md):** diez preguntas para hacer antes de pagar.
+- **[Lista de verificación](modelos/antes-do-robo-real.es.csv):** los diez puntos antes de encender el robot real, con un [ejemplo completado](exemplos/antes-do-robo-real.csv).
 - **[Playbook](PLAYBOOK.es.md):** enseña a armar el kit desde la carpeta vacía, con pedidos para la IA.
-- **[29 pruebas automáticas](testes/test_treino.py):** verifican los cálculos, los bloqueos y que todo dato tenga fuente.
+- **[31 pruebas automáticas](testes/test_treino.py):** verifican los cálculos, los bloqueos y que todo dato tenga fuente.
 
 ---
 
@@ -66,7 +66,7 @@ cd treine-seu-humanoide
 python3 -m unittest discover -s testes
 ```
 
-La salida termina en `Ran 29 tests` y `OK`.
+La salida termina en `Ran 31 tests` y `OK`.
 
 | Comando | Para qué sirve |
 |---|---|

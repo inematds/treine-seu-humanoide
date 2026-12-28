@@ -13,7 +13,7 @@ what I want ─> path ─> does the version allow it? ── no ─> BLOQUEADO (
 
 ## 2. Before you start
 
-Python 3.8 or newer, no dependencies. Zero cost. Tested on Linux with Python 3.12 on 28/12/2026.
+Python 3.8 or newer, no dependencies. Zero cost. Tested on Linux with Python 3.12 on December 28, 2026.
 
 ## 3. The final tree
 
@@ -23,7 +23,7 @@ treine-seu-humanoide/
 ├── dados/modelos.csv                # robot spec sheet, with source and date
 ├── dados/caminhos.csv               # the five training levels
 ├── dados/fatos.csv                  # facts with source
-├── modelos/antes-do-robo-real.csv   # checklist
+├── modelos/antes-do-robo-real.en.csv   # checklist
 ├── modelos/perguntas-ao-vendedor.md
 ├── exemplos/antes-do-robo-real.csv
 └── testes/test_treino.py
@@ -33,7 +33,7 @@ treine-seu-humanoide/
 
 1. 🧠 Create the folder: `mkdir -p meu-humanoide/{dados,modelos,exemplos,testes} && cd meu-humanoide`.
 2. 🧠 Copy the files in the tree above from this repository. To write them from scratch with your AI, use the requests in section 5.
-3. ⚙️ Run `python3 -m unittest discover -s testes`. You are done when `Ran 29 tests` and `OK` appear.
+3. ⚙️ Run `python3 -m unittest discover -s testes`. You are done when `Ran 31 tests` and `OK` appear.
 4. ⚙️ Run `python3 treino.py caminho --quero tarefa --modelo g1; echo $?`. You are done when `BLOQUEADO no Unitree G1` (BLOCKED on the Unitree G1) and the code `1` appear.
 5. ⚙️ Run `python3 treino.py plano --quero tarefa --modelo g1-edu --nome "Guardar canecas"`. You are done when `plano.md` exists.
 6. 🧠 Read your robot's official spec sheet and add a line to `dados/modelos.csv`, with the link and the date.
@@ -55,7 +55,7 @@ treine-seu-humanoide/
 | `o modelo '…' não está na tabela` (the model '…' is not in the table) | Use one of the listed codes or add the line to the CSV |
 | `BLOQUEADO` (BLOCKED) | Read the reason: closed version, no hands, or open program not found |
 | `plano.md já existe` (plano.md already exists) | Choose another name with `--saida` |
-| `escreva sim ou não` (write yes or no) | The `feito` column only accepts sim or não |
+| `escreva sim ou não` (write yes or no) | The `feito` column accepts sim or yes, and não or no |
 
 ## 7. Keeping it up to date
 

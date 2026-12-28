@@ -486,6 +486,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 /* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
 .lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
 
+.cta .so-cel{display:none}
+@media(max-width:820px){.cta .so-cel{display:inline-flex}.cta .so-pc{display:none}}
 #importantes .tres-c,#quanto-custa .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
 @media(min-width:900px){#quem .mapa{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:820px){#importantes .tres-c,#quanto-custa .tres-c{grid-template-columns:minmax(0,1fr)}}
@@ -511,16 +513,18 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <span class="marcao"><span class="nm">Train Your Humanoid</span> <span class="esp">from basic to advanced</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">Not every robot learns.</span> <span class="l">Find out before you pay.</span> <span class="l">Then teach yours.</span></span>
 </h1>
-<p class="lead">The US$13,500 Unitree G1 comes without fingers and won't run your own programs, according to the maker's spec table. This kit shows what each humanoid can do out of the box, what you still need to teach it, and how to teach it: by showing it, by having it copy a person, or by trial and error in a simulator.</p>
+<p class="lead">The US$13,500 Unitree G1 has no fingers and won't run your own programs, according to the maker's spec table. This kit shows what each humanoid can do out of the box, what you still need to teach it, and how to teach it: by showing it, by having it copy a person, or by trial and error in a simulator.</p>
 </div>
 <figure class="f2"><img alt="Train Your Humanoid banner, with a robot wearing a black visor" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
-<a class="btn" href="#comecar">Copy the prompt and start</a>
-<a class="btn ghost" href="#parte-1">See what's in the box</a>
+<a class="btn so-pc" href="#comecar">Copy the prompt and start</a>
+<a class="btn ghost so-pc" href="#parte-1">See what's in the box</a>
+<a class="btn so-cel" href="#parte-1">Compare the robots now</a>
+<a class="btn ghost so-cel" href="https://github.com/inematds/treine-seu-humanoide/blob/main/modelos/perguntas-ao-vendedor.en.md" target="_blank" rel="noopener">10 questions for the seller</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free, on your phone or computer, even if you don't have a robot.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free, on your phone or computer, even if you don't own a robot.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>10 models compared, with sources and dates.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>From the wave button to simulator training, in 6 parts.</span></li>
 </ul>
@@ -544,6 +548,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="analogia"><b>Like in everyday life:</b> a new employee already knows how to walk and talk. The work at your store is something someone has to show them.</p>
 </div></div></section>
 
+
+
 <section id="quem"><div class="wrap">
 <p class="kicker">Where to start</p>
 <h2>Pick the sentence that sounds like you</h2>
@@ -557,6 +563,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <a class="mp" href="#parte-6"><img alt="White helmet next to a stop button" height="600" loading="lazy" src="../assets/quem-6.jpg" width="900"><span class="mp-n">6 · The real robot</span><b>“It worked in the simulator. Now what?”</b><span class="mp-d">You still have to move it to the robot without breaking anything or hurting anyone.</span></a>
 </div>
 </div></section>
+
+
 
 <section id="passos"><div class="wrap">
 <figure class="largo topo-sec"><img alt="The six training steps, from what comes in the box to the real robot" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
@@ -590,47 +598,51 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div>
 </div></section>
 
+
+
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 6 parts</p>
 <h2>What does it already know, and how do you teach it the rest?</h2>
 <p class="sub">From what comes in the box to the real robot. Each kind of thing is learned in its own way.</p>
 <nav class="trilha" aria-label="The 6 parts"><a href="#parte-1">1. The box</a><a href="#parte-2">2. Ready-made</a><a href="#parte-3">3. The task</a><a href="#parte-4">4. Movement</a><a href="#parte-5">5. Walking</a><a href="#parte-6">6. The real robot</a></nav>
 
+
+
 <article class="parte" id="parte-1" aria-labelledby="p1h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p1h">What comes in the box?</h3>
-<p class="resposta">You get a body that balances itself, with cameras, a battery and a controller. <b>What changes from model to model is whether you can teach it something new</b> and whether it has a hand with fingers.</p>
+<p class="resposta">You get a body that keeps its balance, with cameras, a battery and a controller. <b>What changes from one model to another is whether you can teach it something new</b> and whether it has a hand with fingers.</p>
 </div><figure><img alt="Humanoid robot inside an open shipping case, with a battery and controller beside it" height="600" loading="lazy" src="../assets/nivel-1.jpg" width="900"></figure></div>
 <div class="lab">
 <h4>Pick a robot and see what it lets you do</h4>
 <div class="ops" data-grupo role="group" aria-label="Robot model"><button type="button" data-ver="r1">Unitree R1</button><button type="button" data-ver="g1">Unitree G1</button><button type="button" data-ver="g1e">Unitree G1 EDU</button><button type="button" data-ver="neo">1X NEO</button><button type="button" data-ver="k1">Booster K1</button><button type="button" data-ver="x2">AgiBot X2 Neo</button></div>
 <div aria-live="polite">
-<div class="cx" data-caso="r1"><h5>Won't accept your program</h5><p>US$4,900 or US$5,900, before tax and shipping. It comes without fingers. Only the EDU version is open to programming.</p></div>
-<div class="cx" data-caso="g1"><h5>Won't accept your program</h5><p>US$13,500, before tax and shipping. It comes without fingers. Only the EDU version is open to programming.</p></div>
-<div class="cx" data-caso="g1e"><h5>Accepts your program</h5><p>Price on request. It opens up gestures, walking and motors. The three-finger hand is optional.</p></div>
-<div class="cx" data-caso="neo"><h5>1X teaches it, with you</h5><p>US$20,000 or US$499 a month, with deliveries announced for the US first. It has fingers. For a new task, you book a specialist who helps remotely. We found no open programming.</p></div>
+<div class="cx" data-caso="r1"><h5>Doesn't accept your program</h5><p>US$4,900 or US$5,900, before tax and shipping. Comes with AI voice and a controller. Has no fingers. Only the EDU version is open to programming.</p></div>
+<div class="cx" data-caso="g1"><h5>Doesn't accept your program</h5><p>US$13,500, before tax and shipping. Comes with cameras and a controller. Has no fingers. Only the EDU version is open to programming.</p></div>
+<div class="cx" data-caso="g1e"><h5>Accepts your program</h5><p>Price on request. Gives access to gestures, walking and motors. The three-finger hand is optional.</p></div>
+<div class="cx" data-caso="neo"><h5>1X does the teaching, with you</h5><p>US$20,000 or US$499 a month, with deliveries announced for the US first. It walks, talks and has fingers. For a new task, you book a specialist, who assists remotely. We found no open programming.</p></div>
 <div class="cx" data-caso="k1"><h5>Accepts your program</h5><p>Price on request. It walks, gets up after a fall and talks in Chinese or English. The spec sheet lists no fingers.</p></div>
-<div class="cx" data-caso="x2"><h5>Won't accept your program</h5><p>Price on request. It comes without fingers. Only the Ultra version is open to programming.</p></div>
+<div class="cx" data-caso="x2"><h5>Doesn't accept your program</h5><p>Price on request. Has no fingers. Only the Ultra version is open to programming.</p></div>
 </div>
 </div>
 <div class="faca-cab"><p class="kicker">How to do it</p>
 <h4 class="faca-t">Find out if the robot in your quote lets you teach it</h4></div>
 <ol class="faz">
 <li><div><h5>You ask the AI</h5><p>“Show me what the kit knows about the G1.”</p></div><div><h5>What you see</h5><p>The model's spec sheet, with <code>Aceita programa seu: não</code> (accepts your program: no), the source and the date.</p></div><div><h5>If it goes wrong</h5><p>Not in the table? Look for “Secondary Development” on the maker's page.</p></div></li>
-<li><div><h5>You ask the seller</h5><p>The ten questions on the kit's list, in writing.</p></div><div><h5>What you see</h5><p>The exact name of the version on the quote.</p></div><div><h5>If it goes wrong</h5><p>The seller only said “yes”? Ask for the row from the maker's table.</p></div></li>
+<li><div><h5>You ask the seller</h5><p>The ten questions on the kit's list, in writing.</p></div><div><h5>What you see</h5><p>The exact name of the version in the quote.</p></div><div><h5>If it goes wrong</h5><p>The seller only said “yes”? Ask for the line from the maker's table.</p></div></li>
 </ol>
 <div class="quiz"><h4>Check that it's clear</h4>
 <p>Rui found a G1 for US$13,500 and wants it to sort parts in the shop. What's missing?</p>
-<div class="ops"><button type="button" data-q="The basic G1 won't accept your program and comes without fingers. There's no way to train it for this task.">Training the robot with the glasses</button><button type="button" data-q="ok|Right. The maker's table only opens programming on the EDU, and the hand with fingers is optional.">The EDU version and the hands</button><button type="button" data-q="A battery gives more running time. The robot is still closed and has no fingers.">A bigger battery</button></div>
+<div class="ops"><button type="button" data-q="The basic G1 doesn't accept your program and has no fingers. There's no way to train it for this task.">Training the robot with the headset</button><button type="button" data-q="ok|Right. The maker's table only opens programming on the EDU, and the hand with fingers is optional.">The EDU version and the hands</button><button type="button" data-q="A battery gives more run time. The robot is still closed and has no fingers.">A bigger battery</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Dig deeper</h4>
-<details><summary>What is “Secondary Development”?</summary><p>It's the line on the spec sheet that says whether you can install your own program on the robot. It means “developing on your own.” On the basic G1 and R1, it's blank.</p></details>
-<details><summary>Doesn't the R1 page say it's open?</summary><p>It does, in the highlighted text: “fully open control interfaces.” The table on the same page only marks the EDU. Go with the table and ask for written confirmation.</p></details>
+<details><summary>What is “Secondary Development”?</summary><p>It's the line on the spec sheet that says whether you can install your own program on the robot. In plain words, “developing it yourself.” On the basic G1 and R1, that line is blank.</p></details>
+<details><summary>Doesn't the R1 page say it's open?</summary><p>It does, in the highlighted text: “fully open control interfaces.” The table on the same page only checks the EDU. Go with the table and ask for written confirmation.</p></details>
 <details><summary>What about Optimus and Figure?</summary><p>The Figure pages we read show no price and no way to order. Tesla expects to deliver Optimus to outside customers in late 2027, according to Electrek.</p></details>
-<details><summary>Does it get up by itself if it falls?</summary><p>The Booster K1 and the Noetix Bumi do, according to their makers. For the G1, we only found a reseller's claim, and the reseller says it doesn't work with the hands installed.</p></details>
-<details><summary>Can you trust the promo video?</summary><p>Unitree itself warns that some features shown on the page are still being tested. Ask to see what you're going to use, live.</p></details>
+<details><summary>Can it get up on its own if it falls?</summary><p>The Booster K1 and the Noetix Bumi can, according to their makers. For the G1, we only found a reseller's claim, and the reseller says it doesn't work with the hands installed.</p></details>
+<details><summary>Can you trust the promo video?</summary><p>Unitree itself warns that some features shown on the page are still being tested. Ask to see a live demo of what you're going to use.</p></details>
 </div>
-<p class="analogia"><b>Like in everyday life:</b> a carrier-locked phone still turns on and takes pictures. You hit the limit when you try to switch the SIM card.</p>
+<p class="analogia"><b>Like in everyday life:</b> a carrier-locked phone still turns on and takes pictures. You hit the limit when you try to switch SIM cards.</p>
 <p class="guarde"><span>Remember this</span> Before the price, read the line that says whether it accepts your program.</p>
 </article>
 
@@ -662,11 +674,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <details><summary>Can an AI control the robot?</summary><p>Yes. Unitree has released ready-made skills that an agent, such as Codex or Claude Code, picks and combines, with no data recording and no training. The robots mentioned are the R1-D, R1-7a, and G1-D, which are not the regular R1 and G1.</p></details>
 <details><summary>Can it climb stairs?</summary><p>Not in the G1's standard walking mode. The remote control manual says this function isn't included.</p></details>
 <details><summary>Can I use the remote and the program together?</summary><p>No. The G1 manual warns that the robot carries out both commands and can become unstable.</p></details>
-<details><summary>What's a safe distance?</summary><p>The G1 manual calls for at least 6.5 feet (2 meters) between the robot and obstacles, water, or crowds. For the person operating it, it calls for a safe distance but doesn't give a number. The robot is not meant for anyone under 18.</p></details>
+<details><summary>What's a safe distance?</summary><p>The G1 manual calls for at least 2 meters (about 6.6 feet) between the robot and obstacles, water, or crowds. For the person operating it, it calls for a safe distance but doesn't give a number. The robot is not meant for anyone under 18.</p></details>
 </div>
 <p class="analogia"><b>Like in everyday life:</b> before teaching a new recipe, see what the cook already knows how to make.</p>
 <p class="guarde"><span>Remember this</span> If every step is already built in, you need a sequence, not training.</p>
 </article>
+
+
 
 <article class="parte" id="parte-3" aria-labelledby="p3h">
 <div class="p-topo"><div>
@@ -686,7 +700,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">How to do it</p>
 <h4 class="faca-t">Plan the recording before you buy the goggles</h4></div>
 <ol class="faz">
-<li><div><h5>You ask the AI</h5><p>“How many hours does it take to make 100 recordings of 40 seconds each, with 20% thrown out?”</p></div><div><h5>What you see</h5><p><code>Tempo com o robô: 3 h 29 min, com duas pessoas</code> (time with the robot)</p></div><div><h5>If it goes wrong</h5><p>Too much time? Choose a shorter task.</p></div></li>
+<li><div><h5>You ask the AI</h5><p>“How many hours does it take to make 100 recordings of 40 seconds each, with 20% thrown out?”</p></div><div><h5>What you see</h5><p><code>Tempo com o robô: 3 h 29 min, com duas pessoas</code> (3 h 29 min with the robot, with two people)</p></div><div><h5>If it goes wrong</h5><p>Too much time? Choose a shorter task.</p></div></li>
 <li><div><h5>You record</h5><p>One person controls, the other watches safety. Move the object around.</p></div><div><h5>What you see</h5><p>A folder with the recordings. Remove the ones that failed.</p></div><div><h5>If it goes wrong</h5><p>It only succeeds at one spot on the table? You didn't vary the position enough.</p></div></li>
 <li><div><h5>The computer trains</h5><p>The technical person loads the recordings into LeRobot, with a graphics card or in the cloud.</p></div><div><h5>What you see</h5><p>A trained file, which goes to the computer connected to the robot.</p></div><div><h5>If it goes wrong</h5><p>No graphics card? Use the ready-made notebook on Google Colab.</p></div></li>
 <li><div><h5>You test it</h5><p>With the robot secured and someone at the stop button, repeat the task without helping and write down each attempt.</p></div><div><h5>What you see</h5><p>The count of successful tries.</p></div><div><h5>If it goes wrong</h5><p>Too many misses? Go back to the table, lighting, and camera used for recording.</p></div></li>
@@ -705,6 +719,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="analogia"><b>Like in everyday life:</b> teaching someone to fold a shirt means standing beside them and showing it many times, with shirts in different positions.</p>
 <p class="guarde"><span>Remember this</span> You teach a task by showing it, and the quality of the recordings decides the result.</p>
 </article>
+
+
 
 <article class="parte" id="parte-4" aria-labelledby="p4h">
 <div class="p-topo"><div>
@@ -739,6 +755,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="guarde"><span>Remember this</span> Copying the pose is the start. Balance comes from training.</p>
 </article>
 
+
+
 <article class="parte" id="parte-5" aria-labelledby="p5h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p5h">How does it learn to walk?</h3>
@@ -771,6 +789,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="analogia"><b>Like in everyday life:</b> children learn to walk by falling. Here, the one falling is the virtual copy.</p>
 <p class="guarde"><span>Remember this</span> The robot learns whatever earns points. Watch the robot, not just the points.</p>
 </article>
+
+
 
 <article class="parte" id="parte-6" aria-labelledby="p6h">
 <div class="p-topo"><div>
@@ -806,6 +826,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="guarde"><span>Remember this</span> First held, then loose, always with someone on the stop.</p>
 </article>
 
+
+
 <div class="lado"><h3>The 6 parts side by side</h3>
 <div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Part</th><th>How you teach it</th><th>What you need</th><th>Start without a robot</th></tr></thead><tbody>
 <tr><th>1 · The box</th><td data-c="How you teach it">read the spec sheet</td><td data-c="What you need">nothing but the spec sheet</td><td data-c="Start without a robot">doesn't apply</td></tr>
@@ -816,6 +838,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <tr><th>6 · The real robot</th><td data-c="How you teach it">strap in, test, release</td><td data-c="What you need">open version, gantry or strap, emergency stop</td><td data-c="Start without a robot">no</td></tr>
 </tbody></table></div></div>
 </div></section>
+
+
 
 <section id="importantes"><div class="wrap">
 <p class="kicker">Important questions</p>
@@ -835,16 +859,20 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 
 <!-- SEM-IA: o kit é um programa em Python que lê tabelas; não chama IA nem API -->
 
+
+
 <section id="quanto-custa"><div class="wrap">
 <p class="kicker">How much it costs</p>
 <h2>The guide is free. The robot and the graphics card are not.</h2>
 <p class="sub">The guide, the kit and the courses are free, and nothing here charges by use. If you ask an AI for help, it uses up your plan's limit.</p>
 <div class="tres-c">
 <div class="bloco"><h3>To decide and learn</h3><p class="mut">Nothing. The kit runs on a regular computer, with no internet. The courses use a free simulator.</p></div>
-<div class="bloco"><h3>To practice in the simulator</h3><p class="mut">A Linux computer with an NVIDIA graphics card, your own or rented in the cloud. Check the price on the provider's website.</p></div>
+<div class="bloco"><h3>For heavy training in the simulator</h3><p class="mut">A Linux computer with an NVIDIA graphics card, your own or rented in the cloud. Check the price on the provider's website.</p></div>
 <div class="bloco"><h3>For the real robot</h3><p class="mut">From US$4,900 (R1 AIR, closed) to US$29,900 (H2, closed), before tax and shipping, as of December 28, 2026. For Unitree's EDU versions, you have to ask for a quote.</p></div>
 </div>
 </div></section>
+
+
 
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you install</p>
@@ -870,29 +898,31 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div>
 </div></section>
 
+
+
 <section id="kit"><div class="wrap">
 <p class="kicker">What's in the kit</p>
 <h2>Everything you get, in one list</h2>
-<p class="sub">This kit helps you learn what the robot already does, what you still need to teach it, and how. For that, you get:</p>
+<p class="sub">This kit shows you what the robot can already do, what you still need to teach it, and how. For that, you get:</p>
 <div class="duas">
 <div class="bloco">
 <h3>A program that does six things</h3>
 <ul class="lista sim">
-<li><div><strong>Box spec sheet</strong><span>compares 10 models: price, your own program, hands, battery, and warranty.</span></div></li>
+<li><div><strong>Out-of-the-box sheet</strong><span>compares 10 models: price, your own program, hands, battery, and warranty.</span></div></li>
 <li><div><strong>Training path</strong><span>tells you how to teach what you want and whether your version allows it.</span></div></li>
 <li><div><strong>Recording math</strong><span>calculates the hours needed to record the demonstrations.</span></div></li>
 <li><div><strong>Training plan</strong><span>writes the plan: what to solve, in what order, and when to stop.</span></div></li>
-<li><div><strong>Real robot clearance</strong><span>reads the ten-item list and only gives the go-ahead when all are met.</span></div></li>
-<li><div><strong>Facts with sources</strong><span>shows 39 facts, with who said it, the date, and the link.</span></div></li>
+<li><div><strong>Real robot clearance</strong><span>reads the ten-item list and gives the go-ahead only when all are met.</span></div></li>
+<li><div><strong>Sourced facts</strong><span>shows 39 facts, with who said it, the date, and a link.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>And what comes with it</h3>
 <ul class="lista sim">
 <li><div><strong>Questions for the seller</strong><span>ten questions to ask before you pay.</span></div></li>
-<li><div><strong>Checklist</strong><span>the ten items to check before turning on the real robot, plus a filled-out example.</span></div></li>
+<li><div><strong>Checklist</strong><span>the ten items to check before turning on the real robot, plus a filled-in example.</span></div></li>
 <li><div><strong>Playbook</strong><span>teaches you to build the kit from an empty folder, with prompts for the AI.</span></div></li>
-<li><div><strong>29 automated tests</strong><span>check the math, the safety locks, and whether every fact has a source.</span></div></li>
+<li><div><strong>31 automated tests</strong><span>check the math, the safety blocks, and whether every fact has a source.</span></div></li>
 </ul>
 </div>
 </div>
@@ -901,7 +931,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">Get the kit</p>
 <h2>To get started, paste this prompt into your AI</h2>
-<p class="sub"><strong>Only have your phone?</strong> Start without installing anything: <a href="#parte-1">compare the robots in part 1</a> and take the <a href="https://github.com/inematds/treine-seu-humanoide/blob/main/modelos/perguntas-ao-vendedor.md" target="_blank" rel="noopener">ten ready-made questions</a> to the seller. The prompt below is for a computer.</p>
+<p class="sub"><strong>Only have your phone?</strong> Start without installing anything: <a href="#parte-1">compare the robots in part 1</a> and take the <a href="https://github.com/inematds/treine-seu-humanoide/blob/main/modelos/perguntas-ao-vendedor.en.md" target="_blank" rel="noopener">ten ready-made questions</a> to the seller. The prompt below is for a computer.</p>
 <ol class="tres">
 <li><p>On your computer, open Claude Code or Codex. These are AIs that read files and run the kit for you.</p></li>
 <li><p>Paste the prompt. The AI reads the kit and explains it before touching anything.</p></li>
@@ -931,9 +961,13 @@ Don't send commands to any robot, don't install any training program, and don't 
 </div>
 </div></div></section>
 
+
+
 <section id="video" data-gv-secao hidden><div class="wrap">
 <p class="kicker">Videos</p>
 <h2>Watch the project on video</h2>
+
+
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 
@@ -947,12 +981,12 @@ Don't send commands to any robot, don't install any training program, and don't 
 <p class="kicker">Measured</p>
 <h2>What we measured in the simulator</h2>
 <div class="numeros">
-<div class="numero"><b>6.6 m</b><span>is how far the virtual G1 walked in 10 seconds, once trained to walk.</span></div>
-<div class="numero"><b>1.4 s</b><span>was the time it took to fall without that training.</span></div>
-<div class="numero"><b>1.68 s</b><span>until it fell while copying boxing moves, unsupported and not trained to follow the motion.</span></div>
-<div class="numero"><b>29 of 29</b><span>automated tests in the kit passing on December 28, 2026.</span></div>
+<div class="numero"><b>6.6 m</b><span>is how far the virtual G1 walked in 10 seconds, after walk training.</span></div>
+<div class="numero"><b>1.4 s</b><span>was how long it took to fall without that training.</span></div>
+<div class="numero"><b>1.68 s</b><span>until it fell while copying a boxing move, unsupported and not trained to follow the motion.</span></div>
+<div class="numero"><b>31 of 31</b><span>automated tests in the kit passing on December 28, 2026.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Our own measurements in a simulator, in October 2026, in the <a href="https://inematds.github.io/formacao-fth-locomocao-v72/" target="_blank" rel="noopener">Walking</a> and <a href="https://inematds.github.io/formacao-fth-corpo-inteiro-v72/" target="_blank" rel="noopener">Whole Body</a> courses. None were on a physical robot.</p>
+<p class="sub" style="font-size:.93rem">Our own simulator measurements, taken in October 2026 in the <a href="https://inematds.github.io/formacao-fth-locomocao-v72/" target="_blank" rel="noopener">Walking</a> and <a href="https://inematds.github.io/formacao-fth-corpo-inteiro-v72/" target="_blank" rel="noopener">Whole Body</a> courses. None were taken on a physical robot.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -961,18 +995,20 @@ Don't send commands to any robot, don't install any training program, and don't 
 <div class="faq">
 <details><summary>Do I need to know how to code?</summary><p>Not to choose a robot. Not to use what comes ready-made, either. To train it, you or someone on your team needs basic Python and Linux, even with help from an AI.</p></details>
 <details><summary>What is the cheapest one that runs my own program?</summary><p>There is no official price to give you. The ones open to programming, such as G1 EDU, R1 EDU, Booster K1 and AgiBot X2 Ultra, are sold by quote. Ask more than one seller for a quote.</p></details>
-<details><summary>Does it speak Portuguese?</summary><p>We did not find this information on the pages we read. Booster K1 mentions Chinese and English. Ask for a demo in Portuguese before you pay.</p></details>
-<details><summary>Who does repairs in Brazil?</summary><p>We did not find an official service network on the pages we read. This question is on the list for the seller.</p></details>
+<details><summary>Does it speak my language?</summary><p>We did not find this information on the pages we read. Booster K1 mentions Chinese and English. Ask for a demo in your language before you pay.</p></details>
+<details><summary>Who repairs it in my country?</summary><p>We did not find an official service network on the pages we read. This question is on the list for the seller.</p></details>
 <details><summary>Can I train one robot and use the training on another?</summary><p>Usually not directly. The body is different, so the training has to be adapted and tested again.</p></details>
 <details><summary>Is this guide connected to the manufacturers?</summary><p>No. It is an open project by INEMA. Brand names appear only to identify the robots, and the images are illustrations.</p></details>
 </div>
 </div></div></section>
 
+
+
 <section class="fecho"><div class="wrap">
-<h2>What’s the first thing you would teach a humanoid?</h2>
+<h2>What would be the first thing you'd teach a humanoid?</h2>
 <p>The Train Your Humanoid guide and kit are free on inema.club, right on the web.</p>
-<div class="cta"><a class="btn" href="#comecar">Copy the prompt and start</a></div>
-<p class="tresv"><a href="#jeitos">See the 6 parts</a> <span>·</span> <a href="https://github.com/inematds/treine-seu-humanoide/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> <span>·</span> <a href="https://github.com/inematds/treine-seu-humanoide" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<div class="cta"><a class="btn so-pc" href="#comecar">Copy the prompt and start</a><a class="btn so-cel" href="#parte-1">Compare the robots now</a></div>
+<p class="tresv"><a href="#jeitos">See all 6 parts</a> <span>·</span> <a href="https://github.com/inematds/treine-seu-humanoide/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> <span>·</span> <a href="https://github.com/inematds/treine-seu-humanoide" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
