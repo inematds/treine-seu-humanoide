@@ -99,7 +99,7 @@ A passagem para o robô real está em [Do simulador ao chão](https://inematds.g
 - `dados/modelos.csv`: a ficha dos 10 modelos, com fonte e data.
 - `dados/caminhos.csv`: os cinco níveis e o que cada um pede.
 - `dados/fatos.csv`: 39 fatos, com tipo (fabricante, manual, documentação, artigo, imprensa ou medição nossa).
-- `modelos/`, `exemplos/`, `testes/`.
+- `modelos/` e `exemplos/` (lista de conferência e perguntas em português, inglês e espanhol) e `testes/`.
 
 ### Limites
 

@@ -50,7 +50,7 @@ Este kit sirve para que sepas qué hace ya el robot, qué falta enseñarle y por
 **Y lo que viene incluido**
 
 - **[Preguntas al vendedor](modelos/perguntas-ao-vendedor.es.md):** diez preguntas para hacer antes de pagar.
-- **[Lista de verificación](modelos/antes-do-robo-real.es.csv):** los diez puntos antes de encender el robot real, con un [ejemplo completado](exemplos/antes-do-robo-real.csv).
+- **[Lista de verificación](modelos/antes-do-robo-real.es.csv):** los diez puntos antes de encender el robot real, con un [ejemplo completado](exemplos/antes-do-robo-real.es.csv).
 - **[Playbook](PLAYBOOK.es.md):** enseña a armar el kit desde la carpeta vacía, con pedidos para la IA.
 - **[31 pruebas automáticas](testes/test_treino.py):** verifican los cálculos, los bloqueos y que todo dato tenga fuente.
 
@@ -74,7 +74,7 @@ La salida termina en `Ran 31 tests` y `OK`.
 | `python3 treino.py caminho --quero tarefa --modelo g1-edu` | Cómo se enseña y si la versión lo permite |
 | `python3 treino.py gravacao --certas 100 --segundos 40 --descarte 20` | Horas de grabación |
 | `python3 treino.py plano --quero tarefa --modelo g1-edu --nome "Guardar canecas"` | Escribe `plano.md`; no sobrescribe archivos |
-| `python3 treino.py liberar exemplos/antes-do-robo-real.csv` | Verifica los diez puntos |
+| `python3 treino.py liberar exemplos/antes-do-robo-real.es.csv` | Verifica los diez puntos |
 | `python3 treino.py fatos --tema seguranca` | Datos con fuente y fecha |
 
 Objetivos de `--quero`: `pronto`, `rotina`, `tarefa`, `movimento`, `andar`.

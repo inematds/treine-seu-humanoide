@@ -55,7 +55,7 @@ treine-seu-humanoide/
 | `o modelo '…' não está na tabela` | Use um dos códigos listados ou acrescente a linha no CSV |
 | `BLOQUEADO` | Leia o motivo: versão fechada, sem mãos, ou programa aberto não encontrado |
 | `plano.md já existe` | Escolha outro nome com `--saida` |
-| `escreva sim ou não` | A coluna `feito` só aceita sim ou não |
+| `escreva sim ou não` | A coluna `feito` aceita sim, sí, si ou yes para feito, e não, nao ou no para pendente. Vazia também conta como pendente |
 
 ## 7. Manter em dia
 

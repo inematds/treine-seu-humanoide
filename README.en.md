@@ -50,7 +50,7 @@ This kit helps you find out what the robot already does, what still needs to be 
 **And what comes with it**
 
 - **[Questions for the seller](modelos/perguntas-ao-vendedor.en.md):** ten questions to ask before paying.
-- **[Checklist](modelos/antes-do-robo-real.en.csv):** the ten items to check before turning on the real robot, with a [filled-in example](exemplos/antes-do-robo-real.csv).
+- **[Checklist](modelos/antes-do-robo-real.en.csv):** the ten items to check before turning on the real robot, with a [filled-in example](exemplos/antes-do-robo-real.en.csv).
 - **[Playbook](PLAYBOOK.en.md):** teaches you to build the kit from an empty folder, with requests for the AI.
 - **[31 automated tests](testes/test_treino.py):** check the calculations, the blocks, and whether every fact has a source.
 
@@ -74,7 +74,7 @@ The output ends with `Ran 31 tests` and `OK`.
 | `python3 treino.py caminho --quero tarefa --modelo g1-edu` | How to teach it and whether the version allows it |
 | `python3 treino.py gravacao --certas 100 --segundos 40 --descarte 20` | Recording hours |
 | `python3 treino.py plano --quero tarefa --modelo g1-edu --nome "Guardar canecas"` | Writes `plano.md`; does not overwrite files |
-| `python3 treino.py liberar exemplos/antes-do-robo-real.csv` | Checks the ten items |
+| `python3 treino.py liberar exemplos/antes-do-robo-real.en.csv` | Checks the ten items |
 | `python3 treino.py fatos --tema seguranca` | Facts with source and date |
 
 Goals for `--quero`: `pronto`, `rotina`, `tarefa`, `movimento`, `andar`.

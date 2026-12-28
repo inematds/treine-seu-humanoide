@@ -24,8 +24,8 @@ treine-seu-humanoide/
 ├── dados/caminhos.csv               # the five training levels
 ├── dados/fatos.csv                  # facts with source
 ├── modelos/antes-do-robo-real.en.csv   # checklist
-├── modelos/perguntas-ao-vendedor.md
-├── exemplos/antes-do-robo-real.csv
+├── modelos/perguntas-ao-vendedor.en.md
+├── exemplos/antes-do-robo-real.en.csv
 └── testes/test_treino.py
 ```
 
@@ -38,7 +38,7 @@ treine-seu-humanoide/
 5. ⚙️ Run `python3 treino.py plano --quero tarefa --modelo g1-edu --nome "Guardar canecas"`. You are done when `plano.md` exists.
 6. 🧠 Read your robot's official spec sheet and add a line to `dados/modelos.csv`, with the link and the date.
 7. 🧠 Practice in the simulator through the course for your level (table in the README).
-8. ⚙️ Before the real robot, fill in the list and run `python3 treino.py liberar minha-lista.csv` (first copy the list from `modelos/`). You are done when `LISTA COMPLETA: 10 de 10` (LIST COMPLETE: 10 of 10) appears.
+8. ⚙️ Before the real robot, copy `modelos/antes-do-robo-real.en.csv` to `minha-lista.csv`, fill it in with yes or no and run `python3 treino.py liberar minha-lista.csv`. See a filled-in example in `exemplos/antes-do-robo-real.en.csv`. You are done when `LISTA COMPLETA: 10 de 10` (list complete: 10 of 10) appears.
 
 ## 5. Requests for the AI
 
@@ -55,7 +55,7 @@ treine-seu-humanoide/
 | `o modelo '…' não está na tabela` (the model '…' is not in the table) | Use one of the listed codes or add the line to the CSV |
 | `BLOQUEADO` (BLOCKED) | Read the reason: closed version, no hands, or open program not found |
 | `plano.md já existe` (plano.md already exists) | Choose another name with `--saida` |
-| `escreva sim ou não` (write yes or no) | The `feito` column accepts sim or yes, and não or no |
+| `escreva sim ou não` (write yes or no) | In the `feito` (done) column, yes, sim, sí or si mean done; no, não or nao mean pending. An empty cell also counts as pending |
 
 ## 7. Keeping it up to date
 
