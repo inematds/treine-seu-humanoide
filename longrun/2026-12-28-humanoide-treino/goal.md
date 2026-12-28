@@ -16,4 +16,4 @@ Projeto `treine-seu-humanoide` publicado (guia PT/EN/ES + kit + playbook), com c
 - [x] revisor que não escreveu o guia aprova PT, EN e ES
 **Limite**
 - [x] todo fato de `dados/*.csv` tem fonte, tipo e data (teste automático)
-- [x] `~/projetos/robot` sem arquivo alterado por esta tarefa
+- [ ] `~/projetos/robot` sem arquivo alterado por esta tarefa — não cumprido: uma linha de aviso em dois `canal.md` de lá, a pedido do hook, sem commit
